@@ -5,7 +5,7 @@ import java.util.Random;
  * UC2 performs a random toss to decide who plays first and assigns
  * symbols (X or O) to the human and computer accordingly.
  */
-public class TicTacToe {
+public class uc2 {
 
     static boolean isHumanTurn;
     static char humanSymbol;
